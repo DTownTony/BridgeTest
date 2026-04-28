@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99edc7020dc69524699cb2d52db06f34, type: 3}
+  m_Name: BridgeModernStart
+  m_EditorClassIdentifier: Assembly-CSharp::BridgePieceData
+  _pieceType: 0
+  _prefab: {fileID: 6551543039648731487, guid: a7a01f5356c38234abecbb944aa6d69c, type: 3}
+  _length: 7.863
